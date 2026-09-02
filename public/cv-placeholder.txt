@@ -1,0 +1,3 @@
+Place a sanitized academic CV at public/cv.pdf before publishing the Download CV link.
+
+Do not use the private resume PDF that contains phone number, birth date, political status, hometown, ethnicity, or other non-academic personal information.
