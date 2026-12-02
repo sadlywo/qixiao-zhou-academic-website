@@ -76,11 +76,11 @@ export const skillGroups = [
 ] as const;
 
 export const publicationSummary = [
-  { zh: "SCI 论文 15 篇", en: "15 SCI papers" },
+  { zh: "SCI 论文 17 篇（2026-10-15 作品集统计）", en: "17 SCI papers (reported in the 2026-10-15 portfolio)" },
   { zh: "第一 / 共同第一作者论文 6 篇", en: "6 first / co-first author papers" },
   { zh: "在投 / 审 SCI 论文 2 篇", en: "2 SCI manuscripts under review" },
   { zh: "EI 会议论文 2 篇", en: "2 EI conference papers" },
-  { zh: "授权发明专利 17 项", en: "17 granted invention patents" },
-  { zh: "公开发明专利 10 项", en: "10 published invention patent applications" },
+  { zh: "授权发明专利 19 项", en: "19 granted invention patents" },
+  { zh: "去重专利申请 28 项（含授权、公开等状态）", en: "28 distinct patent applications across all statuses" },
   { zh: "授权软件著作权 4 项", en: "4 registered software copyrights" }
 ] as const;

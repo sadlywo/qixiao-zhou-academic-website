@@ -36,6 +36,8 @@ export const publications: Publication[] = [
     venue: "Fundamental Research",
     year: 2026,
     status: "Under review",
+    reviewRound: 1,
+    authorPosition: 1,
     type: "Journal Article",
     tags: ["Physics-Informed Learning", "BiLSTM", "Missing Data", "IMU/MEMS"],
     links: placeholderLinks,
@@ -43,6 +45,58 @@ export const publications: Publication[] = [
       src: "/images/publications/abstract-lnn-imputation.png",
       alt: "Graphical abstract for a physics-informed gated hybrid network for IMU missing data imputation."
     },
+    selected: true
+  },
+  {
+    id: "zhou-2026-tact-crawl-space-traversal",
+    title: "TACT: Top-Contact Admittance-Guided Compliance Training for Proprioceptive Crawl-Space Traversal",
+    authors: "",
+    venue: "IEEE Robotics and Automation Letters (RA-L)",
+    year: 2026,
+    status: "Accepted",
+    authorPosition: 3,
+    type: "Journal Article",
+    tags: ["Proprioception", "Admittance Control", "Compliance Training", "Crawl-Space Traversal"],
+    links: placeholderLinks,
+    selected: true
+  },
+  {
+    id: "zhou-paired-fin-surface-pressure",
+    title: "Paired Fin-Surface Pressure Patterns for Short-Window Motion and Inflow Estimation",
+    authors: "",
+    venue: "OCEANS",
+    year: null,
+    status: "Under review",
+    type: "Conference Paper",
+    tags: ["Fin-Surface Pressure", "Motion Estimation", "Inflow Estimation"],
+    links: placeholderLinks,
+    selected: true
+  },
+  {
+    id: "zhou-2026-flexible-mems-sediment-deformation-coupling",
+    title: "Deformation Coupling between Flexible MEMS Sensor Arrays and Seabed Sediments: Mechanical Modeling, CEL Simulations, and Laboratory Tests",
+    authors: "",
+    venue: "Ocean Engineering",
+    year: 2026,
+    status: "Under review",
+    reviewRound: 1,
+    authorRole: { zh: "参与作者", en: "Contributing author" },
+    type: "Journal Article",
+    tags: ["Flexible MEMS Arrays", "Seabed Sediments", "Mechanical Modeling", "CEL Simulations"],
+    links: placeholderLinks,
+    selected: true
+  },
+  {
+    id: "zhou-trunq-quadruped-mobile-manipulation",
+    title: "TrunQ: A Compliant Elephant Trunk for Quadruped Mobile Manipulation",
+    authors: "",
+    venue: "IEEE International Conference on Robotics and Automation (ICRA 2027)",
+    year: 2027,
+    status: "Under review",
+    authorRole: { zh: "参与作者", en: "Contributing author" },
+    type: "Conference Paper",
+    tags: ["Compliant Manipulation", "Quadruped Robots", "Mobile Manipulation"],
+    links: placeholderLinks,
     selected: true
   },
   {

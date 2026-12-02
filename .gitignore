@@ -4,8 +4,10 @@ out/
 dist/
 coverage/
 tmp/
+.work/
 .superpowers/
 docs/superpowers/
+docs/source-audit/
 *.zip
 *.tsbuildinfo
 .env

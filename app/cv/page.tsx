@@ -11,6 +11,8 @@ import { education, publicationSummary, skillGroups } from "@/data/cv";
 import { homeCopy } from "@/data/home-copy";
 import { profile } from "@/data/profile";
 import { researchInterests } from "@/data/research";
+import { studentRoles, undergraduateService, teachingExperience } from "@/data/campus";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "简历",
@@ -96,6 +98,20 @@ export default function CvPage() {
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section aria-labelledby="cv-leadership-heading">
+            <h2 id="cv-leadership-heading" className="border-b border-slate-200 pb-1 text-[22px] font-semibold text-ink">
+              <LocalizedText text={{ zh: "学生工作、志愿服务与教学", en: "Leadership, Volunteering & Teaching" }} />
+            </h2>
+            <div className="mt-5 space-y-5">
+              {[...studentRoles, ...undergraduateService, ...teachingExperience].map((role) => <article key={role.title.en}>
+                <p className="mb-1 text-xs text-teal-700"><LocalizedText text={role.period} /></p>
+                <h3 className="text-sm font-semibold text-slate-800"><LocalizedText text={role.title} /></h3>
+                <p className="mt-1 text-sm leading-7 text-slate-600"><LocalizedText text={role.detail} /></p>
+              </article>)}
+            </div>
+            <Link href="/campus" className="academic-link mt-4 inline-block text-sm"><LocalizedText text={{ zh: "查看体育照片与学生工作荣誉", en: "View sport photographs and leadership recognition" }} /></Link>
           </section>
 
           <section aria-labelledby="cv-awards-heading">

@@ -1,14 +1,17 @@
 import type { Patent, PatentStatus, SoftwareCopyright } from "./types";
 
 export const patentSummary = {
-  granted: 17,
+  granted: 19,
   published: 10,
-  representative: 6
+  representative: 6,
+  asOf: "2026-10-18",
+  publishedScope: "Historical CV count; not a current count of pending applications"
 } as const;
 
 const statuses: Record<PatentStatus, Patent["status"]> = {
   granted: { zh: "授权", en: "Granted" },
-  published: { zh: "公开", en: "Published application" }
+  published: { zh: "公开", en: "Published application" },
+  unknown: { zh: "授权信息待核", en: "Grant details to verify" }
 };
 
 export const patents: Patent[] = [
@@ -18,11 +21,11 @@ export const patents: Patent[] = [
       zh: "一种软附着惯性测量单元伪影补偿方法及装置",
       en: "Method and Device for Compensating Artifacts in a Soft-Mounted Inertial Measurement Unit"
     },
-    publicationNumber: "CN122329368A",
-    date: "2026.06.03",
+    publicationNumber: "CN122329368B",
+    date: "2026.09.04",
     year: 2026,
-    statusKey: "published",
-    status: statuses.published,
+    statusKey: "granted",
+    status: statuses.granted,
     inventors: {
       zh: "李铁风*，周琦骁，胡益铭等",
       en: "Tiefeng Li*, Qixiao Zhou, Yiming Hu, et al."
@@ -44,8 +47,8 @@ export const patents: Patent[] = [
       zh: "一种惯性测量单元的缺失数据插补方法及装置",
       en: "Method and Device for Imputing Missing Data from an Inertial Measurement Unit"
     },
-    publicationNumber: "CN122015832A",
-    date: "2026.04.15",
+    publicationNumber: "CN122015832B",
+    date: "2026.08.11",
     year: 2026,
     statusKey: "granted",
     status: statuses.granted,
@@ -70,9 +73,9 @@ export const patents: Patent[] = [
       zh: "一种潮滩浅地层形变预测装置及方法",
       en: "Device and Method for Predicting Deformation of Shallow Strata in Tidal Flats"
     },
-    publicationNumber: "CN119642774A",
-    date: "2024.12.06",
-    year: 2024,
+    publicationNumber: "CN119642774B",
+    date: "2025.09.05",
+    year: 2025,
     statusKey: "granted",
     status: statuses.granted,
     inventors: {
@@ -97,10 +100,10 @@ export const patents: Patent[] = [
       en: "Method, Device, Medium, and Product for Processing Array-Based Terrain Measurement Data"
     },
     publicationNumber: "CN118484620A",
-    date: "2024.05.09",
+    date: "2024.08.13",
     year: 2024,
-    statusKey: "published",
-    status: statuses.published,
+    statusKey: "unknown",
+    status: statuses.unknown,
     inventors: {
       zh: "陈家旺*，周琦骁，葛勇强等",
       en: "Jiawang Chen*, Qixiao Zhou, Yongqiang Ge, et al."
@@ -123,10 +126,10 @@ export const patents: Patent[] = [
       en: "Method, System, and Electronic Device for Predicting and Monitoring Muddy Terrain"
     },
     publicationNumber: "CN117648639A",
-    date: "2023.12.06",
-    year: 2023,
-    statusKey: "published",
-    status: statuses.published,
+    date: "2024.03.05",
+    year: 2024,
+    statusKey: "unknown",
+    status: statuses.unknown,
     inventors: {
       zh: "陈家旺*，周琦骁，葛勇强等",
       en: "Jiawang Chen*, Qixiao Zhou, Yongqiang Ge, et al."
@@ -148,9 +151,9 @@ export const patents: Patent[] = [
       zh: "一种海底管道夹具的密封性检测装置及方法",
       en: "Device and Method for Testing the Sealing Performance of a Submarine Pipeline Clamp"
     },
-    publicationNumber: "CN116698300A",
-    date: "2023.04.13",
-    year: 2023,
+    publicationNumber: "CN116698300B",
+    date: "2026.03.31",
+    year: 2026,
     statusKey: "granted",
     status: statuses.granted,
     inventors: {

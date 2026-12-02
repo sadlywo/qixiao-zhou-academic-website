@@ -20,6 +20,7 @@ describe("homepage localization", () => {
       "项目",
       "专利",
       "奖项",
+      "体育与学生工作",
       "简历",
       "联系"
     ]);
@@ -48,14 +49,14 @@ describe("homepage localization", () => {
   });
 
   it("localizes project and award data using the Chinese CV wording", () => {
-    expect(projects).toHaveLength(6);
+    expect(projects).toHaveLength(7);
     expect(projects.slice(0, 2).map((project) => project.role.zh)).toEqual([
       "第一学生负责人",
       "第一学生负责人"
     ]);
     expect(projects[0].title.zh).toBe("码头淤泥区地层形变监测及预测技术研究");
     expect(projects[1].title.zh).toBe("海底管道健康状况实时监测方法研究");
-    expect(projects.slice(2).map((project) => project.role.zh)).toEqual([
+    expect(projects.filter((project) => project.id !== "cast-doctoral-sponsorship").slice(2).map((project) => project.role.zh)).toEqual([
       "参与",
       "参与",
       "参与",

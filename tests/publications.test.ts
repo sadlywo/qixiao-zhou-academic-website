@@ -69,7 +69,7 @@ describe("publication helpers", () => {
   });
 
   it("derives sorted filter options from publication data", () => {
-    expect(getPublicationYears(publications).slice(0, 3)).toEqual([2026, 2025, 2024]);
+    expect(getPublicationYears(publications).slice(0, 3)).toEqual([2027, 2026, 2025]);
     expect(getPublicationTypes(publications)).toEqual(["Conference Paper", "Journal Article"]);
     expect(getPublicationTags(publications)).toContain("IMU/MEMS");
   });

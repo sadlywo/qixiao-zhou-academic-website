@@ -10,7 +10,7 @@ export function sortPublications(items: Publication[]): Publication[] {
   return [...items].sort((a, b) => {
     const imagePriority = Number(Boolean(b.abstractImage)) - Number(Boolean(a.abstractImage));
 
-    return imagePriority || b.year - a.year || a.title.localeCompare(b.title);
+    return imagePriority || (b.year ?? 0) - (a.year ?? 0) || a.title.localeCompare(b.title);
   });
 }
 
@@ -45,7 +45,7 @@ export function filterPublications(items: Publication[], filters: PublicationFil
 }
 
 export function getPublicationYears(items: Publication[]): number[] {
-  return Array.from(new Set(items.map((item) => item.year))).sort((a, b) => b - a);
+  return Array.from(new Set(items.map((item) => item.year).filter((year): year is number => year !== null))).sort((a, b) => b - a);
 }
 
 export function getPublicationTypes(items: Publication[]): PublicationType[] {

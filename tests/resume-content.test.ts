@@ -31,10 +31,10 @@ describe("updated public resume content", () => {
     ]);
   });
 
-  it("contains all six projects and current output totals", () => {
-    expect(projects).toHaveLength(6);
+  it("contains six research projects, the doctoral program and current output totals", () => {
+    expect(projects).toHaveLength(7);
     expect(projects.at(-1)?.id).toBe("underwater-hydraulic-manipulator-control");
-    expect(publicationSummary.map((item) => item.zh)).toContain("授权发明专利 17 项");
+    expect(publicationSummary.map((item) => item.zh)).toContain("授权发明专利 19 项");
     expect(publicationSummary.map((item) => item.zh)).toContain("授权软件著作权 4 项");
   });
 

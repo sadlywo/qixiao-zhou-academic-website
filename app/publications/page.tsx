@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { PageHeader } from "@/components/PageHeader";
 import { PublicationExplorer } from "@/components/PublicationExplorer";
+import { ScholarOverview } from "@/components/ScholarOverview";
+import { UnderReviewPublications } from "@/components/UnderReviewPublications";
 import { homeCopy } from "@/data/home-copy";
 import { publications } from "@/data/publications";
 import { sortPublications } from "@/lib/publications";
@@ -21,7 +23,9 @@ export default function PublicationsPage() {
           title={homeCopy.pages.publications.title}
           description={homeCopy.pages.publications.description}
         />
-        <PublicationExplorer publications={sortPublications(publications)} />
+        <UnderReviewPublications />
+        <div className="mb-10"><ScholarOverview /></div>
+        <PublicationExplorer publications={sortPublications(publications.filter((item) => item.status !== "Under review"))} />
       </Container>
     </main>
   );

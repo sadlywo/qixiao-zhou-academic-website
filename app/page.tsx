@@ -1,13 +1,17 @@
 import Link from "next/link";
 
 import { ContactLinks } from "@/components/ContactLinks";
+import { CampusPreview } from "@/components/CampusPreview";
 import { Container } from "@/components/Container";
 import { Hero } from "@/components/Hero";
 import { LocalizedText } from "@/components/LocalizedText";
 import { MetricGrid } from "@/components/MetricGrid";
+import { NewsSection } from "@/components/NewsSection";
+import { ScholarOverview } from "@/components/ScholarOverview";
 import { PatentItem } from "@/components/PatentItem";
 import { ProjectCard } from "@/components/ProjectCard";
 import { PublicationItem } from "@/components/PublicationItem";
+import { UnderReviewPublications } from "@/components/UnderReviewPublications";
 import { ResearchInterestGrid } from "@/components/ResearchInterestGrid";
 import { SectionHeading } from "@/components/SectionHeading";
 import { homeCopy } from "@/data/home-copy";
@@ -17,7 +21,7 @@ import { publications } from "@/data/publications";
 import { researchInterests } from "@/data/research";
 import { getSelectedPublications } from "@/lib/publications";
 
-const selectedPublications = getSelectedPublications(publications, 3);
+const selectedPublications = getSelectedPublications(publications.filter((item) => item.status !== "Under review"), 3);
 const featuredProjects = projects.slice(0, 2);
 const selectedPatents = patents.filter((patent) => patent.selected);
 
@@ -44,11 +48,17 @@ export default function HomePage() {
           />
           <ResearchInterestGrid interests={researchInterests} />
           <MetricGrid />
+          <ScholarOverview compact />
         </Container>
       </section>
 
+      <div className="border-b border-slate-200 bg-slate-50/40">
+        <Container className="py-12"><NewsSection /></Container>
+      </div>
+
       <section className="border-b border-slate-200">
         <Container className="py-12">
+          <UnderReviewPublications featuredOnly />
           <SectionHeading
             title={homeCopy.sections.publications.title}
             description={homeCopy.sections.publications.description}
@@ -91,6 +101,10 @@ export default function HomePage() {
           <MoreLink href="/patents" text={homeCopy.sections.patents.more} />
         </Container>
       </section>
+
+      <div className="border-b border-slate-200 bg-slate-50/40">
+        <Container className="py-12"><CampusPreview /></Container>
+      </div>
 
       <section>
         <Container className="py-12">

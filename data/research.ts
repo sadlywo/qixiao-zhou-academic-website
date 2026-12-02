@@ -42,8 +42,13 @@ export const researchInterests = [
 ] as const;
 
 export const metrics = [
-  { value: "15", label: { zh: "SCI 论文", en: "SCI Papers" } },
+  { value: "17", label: { zh: "SCI 论文", en: "SCI Papers" } },
   { value: "6", label: { zh: "第一 / 共同第一作者论文", en: "First / Co-first Author Papers" } },
-  { value: "17", label: { zh: "授权发明专利", en: "Granted Invention Patents" } },
+  { value: "19", label: { zh: "授权发明专利", en: "Granted Invention Patents" } },
   { value: "4", label: { zh: "授权软件著作权", en: "Software Copyrights" } }
 ] as const;
+
+export const researchStatisticsNote = {
+  zh: "成果总数依据 2026-10-15 科研作品集；SCI 总数为作品集统计口径，逐篇论文与在审稿件分别展示。",
+  en: "Output totals follow the research portfolio dated 2026-10-15. The SCI total is portfolio-reported; individual publications and manuscripts under review are listed separately."
+} as const;

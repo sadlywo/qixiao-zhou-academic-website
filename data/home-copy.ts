@@ -13,6 +13,7 @@ export const navItems: Array<{ label: LocalizedString; href: string }> = [
   { label: { zh: "项目", en: "projects" }, href: "/projects" },
   { label: { zh: "专利", en: "patents" }, href: "/patents" },
   { label: { zh: "奖项", en: "awards" }, href: "/awards" },
+  { label: { zh: "体育与学生工作", en: "campus" }, href: "/campus" },
   { label: { zh: "简历", en: "CV" }, href: "/cv" },
   { label: { zh: "联系", en: "contact" }, href: "/contact" }
 ];
@@ -111,24 +112,24 @@ export const homeCopy = {
       eyebrow: { zh: "论文", en: "Publications" },
       title: { zh: "研究成果", en: "Research output" },
       description: {
-        zh: "完整论文列表基于当前学术简历整理，可按年份、类型或研究关键词筛选。",
-        en: "A complete publication list initialized from the current academic CV. Use the filters to browse by year, type, or research keyword."
+        zh: "论文与在审稿件按年份、类型或研究关键词筛选；逐篇显示 Google Scholar 被引次数与查询入口。",
+        en: "Browse publications and manuscripts by year, type or research keyword, with per-paper Google Scholar citation counts and source links."
       }
     },
     projects: {
       eyebrow: { zh: "项目", en: "Projects" },
       title: { zh: "海洋传感与监测项目", en: "Marine sensing and monitoring projects" },
       description: {
-        zh: "代表性科研与工程项目，涵盖海底管线、港池沉积物形变、海底监测和港口装备等方向。",
-        en: "Selected research and engineering projects spanning submarine pipelines, dock sediment deformation, seabed monitoring, and port equipment."
+        zh: "代表性科研与工程项目及人才培养计划，涵盖海底管线、港池沉积物形变、海底监测和港口装备等方向。",
+        en: "Selected research and engineering projects and a doctoral talent development program, spanning submarine pipelines, dock sediment deformation, seabed monitoring, and port equipment."
       }
     },
     patents: {
       eyebrow: { zh: "专利", en: "Patents" },
       title: { zh: "发明专利", en: "Invention patents" },
       description: {
-        zh: "从当前学术简历中选取的代表性发明成果，覆盖惯性数据建模、地层形变预测与海底管道检测。",
-        en: "Representative inventions selected from the current academic CV, spanning inertial-data modeling, strata-deformation prediction, and submarine-pipeline inspection."
+        zh: "围绕惯性感知、地层形变与海洋监测形成的发明成果，展示近期申请进展、代表专利原理图、专利清单与软件著作权证书。",
+        en: "Inventions in inertial sensing, strata deformation and marine monitoring, with recent application updates, representative figures, a searchable patent inventory and software registration certificates."
       },
       metrics: {
         granted: { zh: "授权发明专利", en: "Granted invention patents" },

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { Container } from "@/components/Container";
 import { PageHeader } from "@/components/PageHeader";
+import { AcademicExchange } from "@/components/AcademicExchange";
 import { ProjectCard } from "@/components/ProjectCard";
 import { homeCopy } from "@/data/home-copy";
 import { projects } from "@/data/projects";
@@ -25,6 +26,7 @@ export default function ProjectsPage() {
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
+        <AcademicExchange />
       </Container>
     </main>
   );

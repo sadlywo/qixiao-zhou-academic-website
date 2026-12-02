@@ -21,8 +21,11 @@ export type Publication = {
   title: string;
   authors: string;
   venue: string;
-  year: number;
+  year: number | null;
   status: string;
+  reviewRound?: number;
+  authorPosition?: number;
+  authorRole?: LocalizedString;
   type: PublicationType;
   tags: string[];
   links: PublicationLinks;
@@ -40,7 +43,7 @@ export type Project = {
   keywords: LocalizedString[];
 };
 
-export type PatentStatus = "granted" | "published";
+export type PatentStatus = "granted" | "published" | "unknown";
 
 export type Patent = {
   id: string;

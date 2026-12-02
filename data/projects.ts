@@ -52,6 +52,28 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: "cast-doctoral-sponsorship",
+    title: {
+      zh: "中国科协青年科技人才培育工程博士生专项计划",
+      en: "CAST Young Science and Technology Talent Development Program — Doctoral Student Track"
+    },
+    period: "2025",
+    role: { zh: "2025 年度入选者", en: "Selected in the 2025 cohort" },
+    source: {
+      zh: "中国科协；培育学会：中国仪器仪表学会",
+      en: "China Association for Science and Technology (CAST); cultivating society: China Instrument and Control Society"
+    },
+    description: {
+      zh: "入选 2025 年度中国科协青年科技人才培育工程博士生专项计划，培育学会为中国仪器仪表学会，支持博士阶段科研能力提升与学术交流。",
+      en: "Selected for the 2025 doctoral student track of CAST's young science and technology talent development program, with the China Instrument and Control Society as the cultivating society, supporting doctoral research development and academic exchange."
+    },
+    keywords: [
+      { zh: "中国科协", en: "CAST" },
+      { zh: "博士生专项", en: "Doctoral sponsorship" },
+      { zh: "中国仪器仪表学会", en: "China Instrument and Control Society" }
+    ]
+  },
+  {
     id: "seabed-hydrate-mound-monitoring",
     title: {
       zh: "海底水合物丘生长与消亡原位监测机理与方法研究",
